@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ganesh Rathnam portfolio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Lalgudi Shivakumar Ganesh Rathnam is an AI/ML engineer in Arizona who builds LLM applications and predictive models.">
+<meta property="og:title" content="Ganesh Rathnam, AI/ML engineer">
+<meta property="og:description" content="LLM applications and predictive models, from messy data to the cloud.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--deep:#073b40;--teal:#0d6a70;--mint:#e6f3f0;--mist:#f5faf8;--ink:#0b2b2e;--soft:#47676a;--line:#cfe3df;--gold:#ffb629;--coral:#ff6f4e;--red:#c93a1b;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.1;letter-spacing:-.025em;margin:0;text-wrap:balance}
+h1{font-size:clamp(33px,4.3vw,56px);line-height:1.06}h1 span{display:block}h2{font-size:clamp(30px,4vw,46px)}h3{font-size:21px;letter-spacing:-.015em}
+p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px}ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+.in{max-width:1200px;margin:auto;padding-inline:max(18px,4vw)}
+section{padding-block:clamp(56px,8vw,108px)}
+.head{display:grid;gap:12px;margin-bottom:clamp(28px,4vw,48px)}.soft{color:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.b{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;border:2px solid var(--teal);background:none;color:var(--teal);font:700 16px "Plus Jakarta Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.b:hover{transform:translateY(-2px)}.b.go{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.dark .b:not(.go){border-color:#7fb5b4;color:#fff}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:#fff;padding:12px;z-index:9}
+.dark{background:var(--deep);color:#fff}.dark .soft{color:#b9d8d5}
+
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
+nav .in{display:flex;align-items:center;gap:clamp(12px,2.4vw,30px);min-height:70px}
+nav a{text-decoration:none;font-size:15px;font-weight:600;padding-block:11px}nav a:not(.b):hover{color:var(--gold)}
+.logo{display:flex;align-items:center;gap:12px;margin-right:auto;font-size:17px!important;font-weight:800!important;white-space:nowrap}
+.logo svg{width:38px;height:38px;flex:none}nav .b{min-height:42px;padding:0 18px}
+
+.hero{position:relative;overflow:hidden}
+.hero .in{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:min(640px,calc(100vh - 70px))}
+.say{display:grid;gap:22px;align-content:center;padding-block:48px 56px;position:relative;z-index:1}
+.say>p{font-size:19px;max-width:42ch}
+.role{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--gold)}
+.art{position:absolute;inset:0 0 0 50%}.art canvas{width:100%;height:100%;display:block}
+.cap{position:absolute;left:0;right:0;bottom:18px;display:flex;justify-content:space-between;padding:0 clamp(18px,4vw,56px) 0 6%;font-size:14px;font-weight:600;color:#b9d8d5}
+#play{position:absolute;right:20px;top:16px;min-height:44px;padding:0 14px;font-size:14px;border-width:1.5px}
+.facts{background:var(--gold)}.facts ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 32px;padding-block:26px}
+.facts b{display:block;font-size:clamp(24px,2.7vw,34px);font-weight:800;letter-spacing:-.03em;line-height:1.15}.facts span{font-size:15px;font-weight:500;line-height:1.35;display:block}
+
+.cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px;margin-top:26px}
+.card{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 1px 0 var(--line),0 14px 34px -18px rgba(7,59,64,.35);border:1px solid var(--line);grid-column:span 2;transition:transform .2s,box-shadow .2s}
+
+.card:hover{transform:translateY(-5px);box-shadow:0 1px 0 var(--line),0 26px 44px -20px rgba(7,59,64,.45)}
+.card svg{display:block;width:100%;height:auto;aspect-ratio:560/220}
+.card>div{padding:22px 22px 20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card p{font-size:16px;line-height:1.5}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags li{background:var(--mint);color:var(--teal);border-radius:8px;padding:3px 10px;font-size:14px;font-weight:600}
+.links{margin-top:auto;padding-top:4px;display:flex;flex-wrap:wrap;gap:4px 20px;font-weight:700;color:var(--teal);font-size:16px}.links a,.links span{padding-block:8px}.links span{color:var(--soft);font-weight:500}
+
+.tint{background:var(--mint)}
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px clamp(32px,6vw,88px);align-items:start}
+.about>div{display:grid;gap:18px}.about p{font-size:19px}
+.time{position:relative;display:grid;gap:22px}.time:before{content:"";position:absolute;left:15px;top:12px;bottom:12px;width:4px;border-radius:2px;background:linear-gradient(var(--coral),var(--gold),var(--teal))}
+.job{position:relative;margin-left:52px;background:#fff;border-radius:20px;padding:clamp(20px,2.6vw,32px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 40px;box-shadow:0 14px 34px -20px rgba(7,59,64,.4)}
+.job:before{content:"";position:absolute;left:-47px;top:32px;width:24px;height:24px;border-radius:50%;background:#fff;border:6px solid var(--c)}
+.job>div{display:grid;gap:12px;align-content:start}.job ul{display:grid;gap:8px}.job li{padding-left:22px;position:relative;font-size:16px;max-width:66ch}.job li:before{content:"";position:absolute;left:2px;top:10px;width:8px;height:8px;border-radius:3px;background:var(--c)}
+.met{min-width:190px;max-width:220px;align-content:center!important;gap:16px!important}.met b{display:block;font-size:32px;font-weight:800;letter-spacing:-.03em;line-height:1.1;color:var(--teal)}.met span{font-size:14px;color:var(--soft);line-height:1.35;display:block}
+.stack{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.stack>div{border-radius:20px;padding:24px;display:grid;gap:14px;align-content:start;background:var(--mist);border:1px solid var(--line)}
+.stack svg{width:46px;height:46px}.stack .tags li{background:#fff;border:1px solid var(--line)}
+.edu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:18px}.edu>div{border-radius:20px;padding:26px;background:var(--mint);display:grid;gap:6px}
+#contact .in{display:grid;gap:24px}.mail{justify-self:start;font-size:clamp(17px,1.8vw,20px);font-weight:700;color:var(--gold);overflow-wrap:anywhere;line-height:1.15}
+@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr);min-height:0}.say{padding-block:44px 26px}.art{position:relative;inset:auto;height:260px}.cap{padding-inline:18px}#play{position:static;margin:0 max(18px,4vw) 32px}
+.facts ul{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.card{grid-column:1/-1}.about,.job{grid-template-columns:minmax(0,1fr)}.met{max-width:none;display:flex!important;flex-wrap:wrap;gap:12px 32px!important}.stack{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:620px){.stack,.edu{grid-template-columns:minmax(0,1fr)}nav a.x{display:none}nav .in{min-height:62px}.logo span{display:none}.job{margin-left:38px}.job:before{left:-35px}.time:before{left:13px}.b{padding:0 17px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+<nav aria-label="Main"><div class="in">
+<a class="logo" href="#top" aria-label="Ganesh Rathnam, home"><svg viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="11" fill="#ffb629"/><path d="M27 13.5A9.5 9.5 0 1 0 28.5 20H20" fill="none" stroke="#073b40" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="28.5" cy="27.5" r="3" fill="#ff6f4e"/></svg><span>Ganesh Rathnam</span></a>
+<a href="#work">Projects</a><a href="#experience">Experience</a><a class="x" href="#stack">Skills</a><a class="b go" href="#contact">Contact</a>
+</div></nav>
+
+<main id="top">
+<div class="hero dark">
+  <div class="art"><canvas id="cv" role="img" aria-label="Artwork: tangled lines of data pass through a model and come out as three neat, coloured streams"></canvas><div class="cap" aria-hidden="true"><span>Messy data</span><span>Model</span><span>Clear answers</span></div></div>
+  <div class="in"><div class="say">
+    <span class="role">AI / ML engineer in Arizona</span>
+    <h1>Lalgudi Shivakumar <span>Ganesh Rathnam</span></h1>
+    <p>I turn messy data into AI systems people can trust, from LLM applications to predictive models running in the cloud.</p>
+    <div class="row"><a class="b go" href="#work">See my work</a><!--resume--><a class="b" href="resume.pdf" download="Ganesh_Rathnam_Resume.pdf">Resume</a><!--/resume--><a class="b" href="https://github.com/lsganeshrathnam">GitHub</a><a class="b" href="https://www.linkedin.com/in/lsganeshrathnam/">LinkedIn</a></div>
+    <p class="soft" style="font-size:16px">Open to applied AI, ML engineering and data science roles in the US.</p>
+  </div></div>
+  <button class="b" id="play" hidden>Pause</button>
+</div>
+<div class="facts"><ul class="in">
+  <li><b>2+ years</b><span>building ML and AI systems</span></li>
+  <li><b>0.69 to 0.78</b><span>equipment failure recall at Accenture</span></li>
+  <li><b>13% fewer</b><span>unnecessary equipment checks in a client pilot</span></li>
+  <li><b>M.S. in AI</b><span>Robotics and Autonomous Systems, Arizona State</span></li>
+</ul></div>
+
+<section id="work"><div class="in">
+  <div class="head" style="margin-bottom:0"><h2>Projects</h2></div>
+  <div class="cards" id="cards">
+
+  <article class="card"><svg viewBox="0 0 560 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="560" height="220" fill="#0d6a70"/><circle cx="470" cy="30" r="130" fill="#0f7a80"/><g transform="translate(52 48)"><rect width="150" height="124" rx="12" fill="#fff"/><path d="M0 12a12 12 0 0 1 12-12h126a12 12 0 0 1 12 12v20H0z" fill="#ffb629"/><path d="M0 63h150M0 94h150M50 32v92M100 32v92" stroke="#cfe3df" stroke-width="3"/><rect x="108" y="71" width="34" height="15" rx="5" fill="#ff6f4e"/></g><g transform="translate(222 48)"><rect width="126" height="124" rx="12" fill="#e6f3f0"/><path d="M16 26h94M16 46h80M16 86h94M16 106h58" stroke="#8fbab6" stroke-width="7" stroke-linecap="round"/><path d="M16 66h62" stroke="#ff6f4e" stroke-width="9" stroke-linecap="round"/></g><path d="M178 172c0 26 90 26 160 8s70-70 98-70M288 172c40 14 80-58 148-62" fill="none" stroke="#ffb629" stroke-width="4"/><circle cx="466" cy="110" r="36" fill="#ffb629"/><path d="m450 111 11 12 22-25" fill="none" stroke="#073b40" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div><h3>Multi-Agent Contextual Reasoning System</h3><p>Prompt design and evaluation for LLM agents that answer questions using both a table and its surrounding text, tested on the TAT-QA benchmark.</p><ul class="tags"><li>Multi-agent LLMs</li><li>Chain-of-Thought</li><li>Evaluation</li></ul></div></article>
+
+  <article class="card"><svg viewBox="0 0 560 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="560" height="220" fill="#ffb629"/><circle cx="90" cy="220" r="150" fill="#ffc65a"/><g transform="translate(60 46)"><rect x="26" y="-12" width="98" height="126" rx="10" fill="#0d6a70" transform="rotate(8 75 50)"/><rect x="10" y="-4" width="98" height="126" rx="10" fill="#ff6f4e" transform="rotate(-5 60 60)"/><rect width="98" height="126" rx="10" fill="#fff"/><path d="M16 28h66M16 46h66M16 64h44" stroke="#b9d8d5" stroke-width="7" stroke-linecap="round"/><rect x="14" y="86" width="48" height="24" rx="6" fill="#ff6f4e"/><text x="38" y="103" text-anchor="middle" font-size="14" font-weight="800" fill="#fff" font-family="sans-serif">PDF</text></g><path d="M204 112h34M326 112h34" stroke="#073b40" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 12"/><g fill="#073b40"><circle cx="282" cy="112" r="34"/></g><g fill="#ffb629"><circle cx="270" cy="102" r="6"/><circle cx="295" cy="99" r="6"/><circle cx="283" cy="126" r="6"/></g><path d="m270 102 25-3-12 27z" fill="none" stroke="#ffb629" stroke-width="3"/><g transform="translate(384 34)"><rect width="122" height="152" rx="10" fill="#fff"/><rect x="16" y="16" width="60" height="10" rx="5" fill="#073b40"/><g stroke="#b9d8d5" stroke-width="7" stroke-linecap="round"><path d="M38 52h50M38 82h50M38 112h50"/></g><g fill="#0d6a70"><circle cx="22" cy="52" r="6"/><circle cx="22" cy="82" r="6"/><circle cx="22" cy="112" r="6"/></g><g fill="#ff6f4e" font-size="14" font-weight="800" font-family="sans-serif"><text x="98" y="57">2</text><text x="98" y="87">5</text><text x="95" y="117">10</text></g></g></svg>
+    <div><h3>Automated Question Paper Generation</h3><p>A RAG-based team project that writes exam questions from course PDFs. My part: I designed the Mistral-7B prompts, reviewed the generated questions and refined the prompts from that feedback.</p><ul class="tags"><li>RAG</li><li>Mistral-7B</li><li>Prompt engineering</li><li>Human evaluation</li></ul></div></article>
+
+
+
+  <article class="card"><svg viewBox="0 0 380 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="380" height="190" fill="#073b40"/><g fill="#0d6a70"><rect x="50" y="42" width="46" height="148" rx="8"/><rect x="116" y="40" width="46" height="150" rx="8"/><rect x="182" y="48" width="46" height="142" rx="8"/></g><g fill="#ff6f4e"><rect x="50" y="84" width="46" height="106" rx="8"/><rect x="116" y="106" width="46" height="84" rx="8"/><rect x="182" y="90" width="46" height="100" rx="8"/></g><path d="m304 48 52 24-52 24-52-24z" fill="#ffb629"/><path d="M276 86v26c0 9 14 16 28 16s28-7 28-16V86l-28 13z" fill="#ffd27a"/><path d="M350 75v38" stroke="#ffb629" stroke-width="5" stroke-linecap="round"/></svg>
+    <div><h3>Student Performance Prediction</h3><p>Compares six models that predict grade bands, and tests how much they lean on earlier grades. Team project.</p><ul class="tags"><li>scikit-learn</li><li>Keras</li></ul><div class="links"><a href="https://github.com/lsganeshrathnam/student-performance-prediction">Code</a></div></div></article>
+
+
+  </div>
+<p style="margin-top:28px;font-weight:600"><a href="https://github.com/lsganeshrathnam">See more code on GitHub</a></p></div></section>
+
+<section><div class="in about">
+  <h2>From factory sensors to LLM agents</h2>
+  <div><p>I studied AI and data science in Chennai, where I built recommenders at Photon and predicted equipment failures at Accenture. At Accenture I also took models into daily use, with predictions feeding a plant's maintenance dashboard.</p>
+  <p>I then came to Arizona State for my master's, and moved into LLMs, agents and evaluation. Most recently I interned as an AI engineer at Augment AI Labs.</p></div>
+</div></section>
+
+<section id="experience" class="tint"><div class="in">
+  <div class="head"><h2>Experience</h2></div>
+  <div class="time">
+  <article class="job" style="--c:#ff6f4e"><div><div><h3>AI Engineer Intern, Augment AI Labs</h3><p class="soft">Jun to Sep 2026, Arizona</p></div>
+    <ul><li>Built automated visual checks that catch display differences across mobile devices.</li><li>Improved Python APIs and serverless functions, with database and cloud integration.</li><li>Added data validation and event-driven notifications.</li></ul></div></article>
+  <article class="job" style="--c:#ffb629"><div><div><h3>AI/ML Engineer, Accenture</h3><p class="soft">Mar 2023 to Jul 2024, Chennai</p></div>
+    <ul><li>Predicted equipment failures from vibration, temperature and pressure data across six manufacturing assets.</li><li>Trained gradient boosting models with chronological splits, so no future data leaked into training.</li><li>Deployed daily predictions on Amazon SageMaker for the plant's maintenance dashboard.</li></ul></div>
+    <div class="met"><div><b>0.69 to 0.78</b><span>failure recall</span></div><div><b>13% fewer</b><span>unnecessary equipment checks in the client pilot</span></div></div></article>
+  <article class="job" style="--c:#0d6a70"><div><div><h3>ML Engineer Intern, Photon</h3><p class="soft">Aug 2022 to Feb 2023, Chennai</p></div>
+    <ul><li>Built a product recommender from 45,000 anonymized browsing and purchase events.</li><li>Served the rankings through a REST API and documented where the model struggles with new items.</li></ul></div>
+    <div class="met"><div><b>9% better</b><span>offline Precision@10 than a popularity baseline</span></div></div></article>
+  </div>
+</div></section>
+
+<section id="stack"><div class="in">
+  <div class="head"><h2>Skills and education</h2></div>
+  <div class="stack">
+    <div><svg viewBox="0 0 46 46" aria-hidden="true"><rect width="46" height="46" rx="14" fill="#ff6f4e"/><path d="M12 15h22v14H22l-6 5v-5h-4z" fill="#fff"/></svg><h3>LLM apps</h3><ul class="tags"><li>RAG</li><li>LangChain</li><li>LangGraph</li><li>MCP</li><li>Function calling</li><li>LoRA, PEFT</li><li>LLM evaluation</li></ul></div>
+    <div><svg viewBox="0 0 46 46" aria-hidden="true"><rect width="46" height="46" rx="14" fill="#ffb629"/><path d="M13 16 32 13M13 16l19 17M13 31l19-18M13 31l19 2" stroke="#073b40" stroke-width="2.5"/><g fill="#073b40"><circle cx="13" cy="16" r="4"/><circle cx="13" cy="31" r="4"/><circle cx="32" cy="13" r="4"/><circle cx="32" cy="33" r="4"/></g></svg><h3>Machine learning</h3><ul class="tags"><li>scikit-learn</li><li>PyTorch</li><li>TensorFlow</li><li>Hugging Face</li><li>Feature engineering</li></ul></div>
+    <div><svg viewBox="0 0 46 46" aria-hidden="true"><rect width="46" height="46" rx="14" fill="#0d6a70"/><path d="M12 15v16c0 3 5 5 11 5s11-2 11-5V15z" fill="#bfe3dd"/><ellipse cx="23" cy="15" rx="11" ry="5" fill="#fff"/></svg><h3>Data</h3><ul class="tags"><li>Python</li><li>SQL</li><li>pandas</li><li>Spark</li><li>PostgreSQL</li><li>FAISS</li><li>Pinecone</li><li>pgvector</li></ul></div>
+    <div><svg viewBox="0 0 46 46" aria-hidden="true"><rect width="46" height="46" rx="14" fill="#073b40"/><path d="M15 33a7 7 0 0 1-1-14 10 10 0 0 1 19-1 7.500 7.500 0 0 1-1 15z" fill="#ffb629"/></svg><h3>Cloud and MLOps</h3><ul class="tags"><li>AWS SageMaker</li><li>Bedrock</li><li>FastAPI</li><li>Docker</li><li>Kubernetes</li><li>MLflow</li><li>GitHub Actions</li></ul></div>
+  </div>
+  <div class="edu">
+    <div style="align-content:start"><h3>Arizona State University</h3><p>M.S. Robotics and Autonomous Systems (Artificial Intelligence)</p><p class="soft">Aug 2024 to May 2026<br>GPA: 3.57/4.00</p></div>
+    <div style="align-content:start"><h3>Sri Venkateswara College of Engineering</h3><p>B.Tech. Artificial Intelligence and Data Science</p><p class="soft">Dec 2020 to May 2024<br>GPA: 3.22/4.00</p></div>
+  </div>
+</div></section>
+</main>
+
+<section id="contact" class="dark"><div class="in">
+  <h2>Let's build something useful</h2>
+  <p class="soft">Have an AI, ML or data science role in mind? Send me an email.</p>
+  <a class="mail" href="mailto:rathnamshivakumar78@gmail.com">rathnamshivakumar78@gmail.com</a>
+</div></section>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+
+/* ---------- Hero artwork: tangled strands -> model -> three clean streams ---------- */
+const cv=$('cv'),cx=cv.getContext('2d'),base=document.createElement('canvas'),bx=base.getContext('2d');
+const COL=['#ffb629','#ff6f4e','#7fe0d2'],N=60,ST=90;
+let W,H,strands=[],run=true,seen=true,raf=0;
+let seed=11;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647,ease=t=>t*t*(3-2*t);
+const build=()=>{
+  const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);if(!r.width)return;
+  W=r.width;H=r.height;for(const c of[cv,base]){c.width=W*d;c.height=H*d}cx.setTransform(d,0,0,d,0,0);bx.setTransform(d,0,0,d,0,0);
+  seed=11;strands=[];const sp=46*Math.min(1,H/400),mx=W*.5,cy=H*.47,gap=Math.min(H*.23,130);
+  for(let i=0;i<N;i++){
+    const k=i%3,y0=H*(.06+.8*rnd()),a=H*(.1+.17*rnd()),f=1.2+rnd()*2.4,ph=rnd()*6.3,slot=(Math.floor(i/3)/(N/3-1)-.5),p=[];
+    for(let s=0;s<=ST;s++){
+      const t=s/ST,x=-W*.02+t*W*1.04;let y;
+      if(x<mx){const u=Math.max(0,x/mx),q=ease(u);y=cy+(y0-cy)*(1-q)+a*Math.sin(f*u*6.3+ph)*(1-q)*Math.min(1,.35+u*2)+slot*sp*q}
+      else{const q=ease(Math.min(1,(x-mx)/(W*.27)));y=cy+slot*sp+((k-1)*gap+slot*(gap*.5)-slot*sp)*q}
+      p.push(x,y);
+    }
+    strands.push({p,k,d:[rnd(),rnd()],v:.00075+rnd()*.0006});
+  }
+  bx.clearRect(0,0,W,H);bx.lineWidth=1.7;bx.lineCap='round';
+  for(const s of strands){
+    const g=bx.createLinearGradient(0,0,W,0);g.addColorStop(0,'rgba(160,214,209,0)');g.addColorStop(.14,'rgba(160,214,209,.42)');g.addColorStop(.46,'rgba(190,230,226,.6)');g.addColorStop(.56,COL[s.k]);g.addColorStop(1,COL[s.k]);
+    bx.strokeStyle=g;bx.beginPath();bx.moveTo(s.p[0],s.p[1]);for(let i=2;i<s.p.length;i+=2)bx.lineTo(s.p[i],s.p[i+1]);bx.stroke();
+  }
+  // the model: a lens the strands pass through
+  const z=Math.min(1,H/400),lh=118*z,lw=62*z,R=150*z,x=mx-lw/2,y=cy-lh/2,glow=bx.createRadialGradient(mx,cy,10*z,mx,cy,R);
+  glow.addColorStop(0,'rgba(255,182,41,.42)');glow.addColorStop(1,'rgba(255,182,41,0)');bx.fillStyle=glow;bx.fillRect(mx-R,cy-R,2*R,2*R);
+  const body=bx.createLinearGradient(x,y,x+lw,y+lh);body.addColorStop(0,'#ffffff');body.addColorStop(1,'#bfe3dd');bx.fillStyle=body;bx.beginPath();bx.roundRect(x,y,lw,lh,26*z);bx.fill();
+  const L=[[mx-15*z,[-28*z,0,28*z]],[mx+15*z,[-16*z,16*z]]];bx.strokeStyle='#0d6a70';bx.lineWidth=2.5;
+  for(const a of L[0][1])for(const b of L[1][1]){bx.beginPath();bx.moveTo(L[0][0],cy+a);bx.lineTo(L[1][0],cy+b);bx.stroke()}
+  bx.fillStyle='#073b40';for(const[a,ys]of L)for(const b of ys){bx.beginPath();bx.arc(a,cy+b,6.5*z,0,7);bx.fill()}
+  frame(0);
+};
+const frame=dt=>{
+  cx.clearRect(0,0,W,H);cx.drawImage(base,0,0,W,H);const mx=W*.5,cy=H*.47;
+  for(const s of strands)for(let j=0;j<2;j++){
+    s.d[j]=(s.d[j]+s.v*dt/12)%1;const q=s.d[j]*ST,i=Math.floor(q),f=q-i,x=s.p[i*2]+(s.p[i*2+2]-s.p[i*2])*f,y=s.p[i*2+1]+(s.p[i*2+3]-s.p[i*2+1])*f;
+    if(Math.abs(x-mx)<34*Math.min(1,H/400)&&Math.abs(y-cy)<60)continue;
+    cx.fillStyle=x<mx?'#fff':COL[s.k];cx.globalAlpha=x<mx?.35+.6*x/mx:1;cx.beginPath();cx.arc(x,y,x<mx?2.8:3.8,0,7);cx.fill();
+  }
+  cx.globalAlpha=1;
+};
+let prev=0;const loop=t=>{raf=0;if(!run||!seen)return;frame(Math.min(50,t-prev||16));prev=t;raf=requestAnimationFrame(loop)};
+const kick=()=>{if(run&&seen&&!raf)raf=requestAnimationFrame(loop)};
+const art=new ResizeObserver(build);art.observe(cv);
+const eye=new IntersectionObserver(e=>{seen=e[0].isIntersecting;kick()});eye.observe(cv);
+$('play').hidden=false;
+$('play').onclick=()=>{run=!run;$('play').textContent=run?'Pause':'Play';kick()};
+
+}
+</script>
+</body>
+</html>
