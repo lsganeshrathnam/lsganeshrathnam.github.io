@@ -8,11 +8,18 @@
 <meta property="og:title" content="Ganesh Rathnam, AI/ML engineer">
 <meta property="og:description" content="LLM applications and predictive models, from messy data to the cloud.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://lsganeshrathnam.github.io/">
+<meta property="og:image" content="https://lsganeshrathnam.github.io/share.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ganesh Rathnam, AI/ML engineer">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://lsganeshrathnam.github.io/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'%3E%3Crect width='38' height='38' rx='11' fill='%23ffb629'/%3E%3Cpath d='M27 13.5A9.5 9.5 0 1 0 28.5 20H20' fill='none' stroke='%23073b40' stroke-width='4.500' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='28.5' cy='27.5' r='3' fill='%23ff6f4e'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 <style>
 :root{color-scheme:light;--deep:#073b40;--teal:#0d6a70;--mint:#e6f3f0;--mist:#f5faf8;--ink:#0b2b2e;--soft:#47676a;--line:#cfe3df;--gold:#ffb629;--coral:#ff6f4e;--red:#c93a1b;--white:#fff}
-*{box-sizing:border-box;min-width:0}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html{scroll-padding-top:84px;scroll-behavior:smooth}
 body{margin:0;background:var(--white);color:var(--ink);font:17px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-weight:800;line-height:1.1;letter-spacing:-.025em;margin:0;text-wrap:balance}
@@ -69,6 +76,15 @@ nav a{text-decoration:none;font-size:15px;font-weight:600;padding-block:11px}nav
 .stack svg{width:46px;height:46px}.stack .tags li{background:#fff;border:1px solid var(--line)}
 .edu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:18px}.edu>div{border-radius:20px;padding:26px;background:var(--mint);display:grid;gap:6px}
 #contact .in{display:grid;gap:24px}.mail{justify-self:start;font-size:clamp(17px,1.8vw,20px);font-weight:700;color:var(--gold);overflow-wrap:anywhere;line-height:1.15}
+.n{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:left;text-decoration:underline dotted 2px;text-underline-offset:.2em}.n:hover{text-decoration-style:solid}
+.facts span{margin-top:7px}
+.res .n{font-weight:700;color:var(--teal)}
+.hint{display:flex;align-items:center;gap:10px;color:var(--soft);font-weight:500}.hint svg{width:22px;height:22px;flex:none}
+#ev{width:min(520px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;border:0;border-radius:24px;padding:0;color:var(--ink);box-shadow:0 30px 80px -20px rgba(7,59,64,.6)}#ev::backdrop{background:rgba(7,59,64,.62)}
+#ev header{background:var(--deep);color:#fff;padding:24px 26px}#ev h2{font-size:30px;color:var(--gold)}#ev header p{margin-top:6px}
+#ev dl{margin:0;padding:22px 26px 6px;display:grid;gap:16px}#ev dt{font-weight:800;color:var(--teal);font-size:15px}#ev dd{margin:2px 0 0;font-size:16px;line-height:1.5}
+#ev footer{padding:14px 26px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.also{margin-top:18px;font-size:16px}
 @media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr);min-height:0}.say{padding-block:44px 26px}.art{position:relative;inset:auto;height:260px}.cap{padding-inline:18px}#play{position:static;margin:0 max(18px,4vw) 32px}
 .facts ul{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.card{grid-column:1/-1}.about,.job{grid-template-columns:minmax(0,1fr)}.met{max-width:none;display:flex!important;flex-wrap:wrap;gap:12px 32px!important}.stack{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(max-width:620px){.stack,.edu{grid-template-columns:minmax(0,1fr)}nav a.x{display:none}nav .in{min-height:62px}.logo span{display:none}.job{margin-left:38px}.job:before{left:-35px}.time:before{left:13px}.b{padding:0 17px}}
@@ -95,26 +111,26 @@ nav a{text-decoration:none;font-size:15px;font-weight:600;padding-block:11px}nav
   <button class="b" id="play" hidden>Pause</button>
 </div>
 <div class="facts"><ul class="in">
-  <li><b>2+ years</b><span>building ML and AI systems</span></li>
-  <li><b>0.69 to 0.78</b><span>equipment failure recall at Accenture</span></li>
-  <li><b>13% fewer</b><span>unnecessary equipment checks in a client pilot</span></li>
-  <li><b>M.S. in AI</b><span>Robotics and Autonomous Systems, Arizona State</span></li>
+  <li><b><button type="button" class="n" data-n="years" aria-haspopup="dialog">2+ years</button></b><span>building ML and AI systems</span></li>
+  <li><b><button type="button" class="n" data-n="recall" aria-haspopup="dialog">0.69 to 0.78</button></b><span>equipment failure recall at Accenture</span></li>
+  <li><b><button type="button" class="n" data-n="checks" aria-haspopup="dialog">13% fewer</button></b><span>unnecessary equipment checks in a client pilot</span></li>
+  <li><b>M.S., ASU</b><span>Robotics and Autonomous Systems (Artificial Intelligence)</span></li>
 </ul></div>
 
 <section id="work"><div class="in">
-  <div class="head" style="margin-bottom:0"><h2>Projects</h2></div>
+  <div class="head" style="margin-bottom:0"><h2>Projects</h2><p class="hint"><svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="11" fill="#0d6a70"/><path d="m6 11.500 3.500 3.500L16 8" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/></svg>Check my numbers: click any underlined number to see where it comes from.</p></div>
   <div class="cards" id="cards">
 
   <article class="card"><svg viewBox="0 0 560 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="560" height="220" fill="#0d6a70"/><circle cx="470" cy="30" r="130" fill="#0f7a80"/><g transform="translate(52 48)"><rect width="150" height="124" rx="12" fill="#fff"/><path d="M0 12a12 12 0 0 1 12-12h126a12 12 0 0 1 12 12v20H0z" fill="#ffb629"/><path d="M0 63h150M0 94h150M50 32v92M100 32v92" stroke="#cfe3df" stroke-width="3"/><rect x="108" y="71" width="34" height="15" rx="5" fill="#ff6f4e"/></g><g transform="translate(222 48)"><rect width="126" height="124" rx="12" fill="#e6f3f0"/><path d="M16 26h94M16 46h80M16 86h94M16 106h58" stroke="#8fbab6" stroke-width="7" stroke-linecap="round"/><path d="M16 66h62" stroke="#ff6f4e" stroke-width="9" stroke-linecap="round"/></g><path d="M178 172c0 26 90 26 160 8s70-70 98-70M288 172c40 14 80-58 148-62" fill="none" stroke="#ffb629" stroke-width="4"/><circle cx="466" cy="110" r="36" fill="#ffb629"/><path d="m450 111 11 12 22-25" fill="none" stroke="#073b40" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <div><h3>Multi-Agent Contextual Reasoning System</h3><p>A group master's course project on LLM agents that answer questions using both a table and its surrounding text, tested on the TAT-QA benchmark. My part: Chain-of-Thought prompting and the evaluation workflows.</p><p class="res"><b>Result:</b> adding one worked example to the prompt raised accuracy on logical questions from 58.2% to 74.1%.</p><ul class="tags"><li>Multi-agent LLMs</li><li>Chain-of-Thought</li><li>Evaluation</li></ul></div></article>
+    <div><h3>Multi-Agent Contextual Reasoning System</h3><p>A group master's course project on LLM agents that answer questions using both a table and its surrounding text, tested on the TAT-QA benchmark. My part: Chain-of-Thought prompting and the evaluation workflows.</p><p class="res"><b>Result:</b> adding one worked example to the prompt raised accuracy on logical questions from <button type="button" class="n" data-n="tat" aria-haspopup="dialog">58.2% to 74.1%</button>.</p><ul class="tags"><li>Multi-agent LLMs</li><li>Chain-of-Thought</li><li>Evaluation</li></ul></div></article>
 
   <article class="card"><svg viewBox="0 0 560 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="560" height="220" fill="#ffb629"/><circle cx="90" cy="220" r="150" fill="#ffc65a"/><g transform="translate(60 46)"><rect x="26" y="-12" width="98" height="126" rx="10" fill="#0d6a70" transform="rotate(8 75 50)"/><rect x="10" y="-4" width="98" height="126" rx="10" fill="#ff6f4e" transform="rotate(-5 60 60)"/><rect width="98" height="126" rx="10" fill="#fff"/><path d="M16 28h66M16 46h66M16 64h44" stroke="#b9d8d5" stroke-width="7" stroke-linecap="round"/><rect x="14" y="86" width="48" height="24" rx="6" fill="#ff6f4e"/><text x="38" y="103" text-anchor="middle" font-size="14" font-weight="800" fill="#fff" font-family="sans-serif">PDF</text></g><path d="M204 112h34M326 112h34" stroke="#073b40" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 12"/><g fill="#073b40"><circle cx="282" cy="112" r="34"/></g><g fill="#ffb629"><circle cx="270" cy="102" r="6"/><circle cx="295" cy="99" r="6"/><circle cx="283" cy="126" r="6"/></g><path d="m270 102 25-3-12 27z" fill="none" stroke="#ffb629" stroke-width="3"/><g transform="translate(384 34)"><rect width="122" height="152" rx="10" fill="#fff"/><rect x="16" y="16" width="60" height="10" rx="5" fill="#073b40"/><g stroke="#b9d8d5" stroke-width="7" stroke-linecap="round"><path d="M38 52h50M38 82h50M38 112h50"/></g><g fill="#0d6a70"><circle cx="22" cy="52" r="6"/><circle cx="22" cy="82" r="6"/><circle cx="22" cy="112" r="6"/></g><g fill="#ff6f4e" font-size="14" font-weight="800" font-family="sans-serif"><text x="98" y="57">2</text><text x="98" y="87">5</text><text x="95" y="117">10</text></g></g></svg>
-    <div><h3>Automated Question Paper Generation</h3><p>A RAG-based team project that writes exam questions from course PDFs. My part: I designed the Mistral-7B prompts, reviewed the generated questions and refined the prompts from that feedback.</p><p class="res"><b>Result:</b> reviewing 100+ outputs exposed unclear wording, repeated questions and gaps against the course content.</p><ul class="tags"><li>RAG</li><li>Mistral-7B</li><li>Prompt engineering</li><li>Human evaluation</li></ul></div></article>
+    <div><h3>Automated Question Paper Generation</h3><p>A RAG-based team project that writes exam questions from course PDFs. My part: I designed the Mistral-7B prompts, reviewed the generated questions and refined the prompts from that feedback.</p><p class="res"><b>Result:</b> reviewing <button type="button" class="n" data-n="outs" aria-haspopup="dialog">100+ outputs</button> exposed unclear wording, repeated questions and gaps against the course content.</p><ul class="tags"><li>RAG</li><li>Mistral-7B</li><li>Prompt engineering</li><li>Human evaluation</li></ul></div></article>
 
 
 
   <article class="card"><svg viewBox="0 0 380 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="380" height="190" fill="#073b40"/><g fill="#0d6a70"><rect x="50" y="42" width="46" height="148" rx="8"/><rect x="116" y="40" width="46" height="150" rx="8"/><rect x="182" y="48" width="46" height="142" rx="8"/></g><g fill="#ff6f4e"><rect x="50" y="84" width="46" height="106" rx="8"/><rect x="116" y="106" width="46" height="84" rx="8"/><rect x="182" y="90" width="46" height="100" rx="8"/></g><path d="m304 48 52 24-52 24-52-24z" fill="#ffb629"/><path d="M276 86v26c0 9 14 16 28 16s28-7 28-16V86l-28 13z" fill="#ffd27a"/><path d="M350 75v38" stroke="#ffb629" stroke-width="5" stroke-linecap="round"/></svg>
-    <div><h3>Student Performance Prediction</h3><p>A team project comparing six models that predict students' grade bands. My part: preparing the data, comparing the models and evaluating their results.</p><p class="res"><b>Result:</b> Random Forest reached 86.6% accuracy, but only 64.7% without earlier grades, so most of the signal came from past results.</p><ul class="tags"><li>scikit-learn</li><li>Keras</li></ul><div class="links"><a href="https://github.com/lsganeshrathnam/student-performance-prediction">Code</a></div></div></article>
+    <div><h3>Student Performance Prediction</h3><p>A team project comparing six models that predict students' grade bands. My part: preparing the data, comparing the models and evaluating their results.</p><p class="res"><b>Result:</b> Random Forest reached <button type="button" class="n" data-n="rf" aria-haspopup="dialog">86.6%</button> accuracy, but only <button type="button" class="n" data-n="nog" aria-haspopup="dialog">64.7%</button> without earlier grades, so most of the signal came from past results.</p><ul class="tags"><li>scikit-learn</li><li>Keras</li></ul><div class="links"><a href="https://github.com/lsganeshrathnam/student-performance-prediction">Code</a></div></div></article>
 
 
   </div>
@@ -122,7 +138,7 @@ nav a{text-decoration:none;font-size:15px;font-weight:600;padding-block:11px}nav
 
 <section><div class="in about">
   <h2>From factory sensors to LLM agents</h2>
-  <div><p>I studied AI and data science in Chennai, where I built recommenders at Photon and predicted equipment failures at Accenture. At Accenture I also took models into daily use, with predictions feeding a plant's maintenance dashboard.</p>
+  <div><p>I studied AI and data science in Chennai, where I built recommenders at Photon and predicted equipment failures at Accenture. At Accenture I also deployed models that ran daily and fed a plant's maintenance dashboard.</p>
   <p>I then came to Arizona State for my master's, and moved into LLMs, agents and evaluation. Most recently I interned as an AI engineer at Augment AI Labs.</p></div>
 </div></section>
 
@@ -133,10 +149,10 @@ nav a{text-decoration:none;font-size:15px;font-weight:600;padding-block:11px}nav
     <ul><li>Developed automated visual regression checks for cross-platform mobile interfaces, generating reusable UI baselines across components and device configurations to detect rendering inconsistencies.</li><li>Engineered data validation and standardization workflows for application records, identifying inconsistent fields and improving data integrity for downstream backend processing and reporting.</li><li>Enhanced Python API endpoints and serverless backend functions, integrating database operations and cloud services to support reliable application workflows and data exchange.</li><li>Integrated event-driven notification workflows with backend services and a managed messaging platform, enabling application alerts triggered by relevant system events and updates.</li></ul></div></article>
   <article class="job" style="--c:#ffb629"><div><div><h3>AI/ML Engineer, Accenture</h3><p class="soft">Mar 2023 to Jul 2024, Chennai, India</p></div>
     <ul><li>Predicted equipment failures from vibration, temperature and pressure data across six manufacturing assets.</li><li>Trained gradient boosting models with chronological splits, so no future data leaked into training.</li><li>Deployed daily predictions on Amazon SageMaker for the plant's maintenance dashboard.</li></ul></div>
-    <div class="met"><div><b>0.69 to 0.78</b><span>failure recall</span></div><div><b>13% fewer</b><span>unnecessary equipment checks in the client pilot</span></div></div></article>
+    <div class="met"><div><b><button type="button" class="n" data-n="recall" aria-haspopup="dialog">0.69 to 0.78</button></b><span>failure recall</span></div><div><b><button type="button" class="n" data-n="checks" aria-haspopup="dialog">13% fewer</button></b><span>unnecessary equipment checks in the client pilot</span></div></div></article>
   <article class="job" style="--c:#0d6a70"><div><div><h3>ML Engineer Intern, Photon</h3><p class="soft">Aug 2022 to Feb 2023, Chennai, India</p></div>
     <ul><li>Built a product recommender from 45,000 anonymized browsing and purchase events.</li><li>Served the rankings through a REST API and documented where the model struggles with new items.</li></ul></div>
-    <div class="met"><div><b>9% better</b><span>offline Precision@10 than a popularity baseline</span></div></div></article>
+    <div class="met"><div><b><button type="button" class="n" data-n="prec" aria-haspopup="dialog">9% better</button></b><span>offline Precision@10 than a popularity baseline</span></div></div></article>
   </div>
 </div></section>
 
@@ -152,6 +168,7 @@ nav a{text-decoration:none;font-size:15px;font-weight:600;padding-block:11px}nav
     <div style="align-content:start"><h3>Arizona State University</h3><p>M.S. Robotics and Autonomous Systems (Artificial Intelligence)</p><p class="soft">Aug 2024 to May 2026<br>GPA: 3.57/4.00</p></div>
     <div style="align-content:start"><h3>Sri Venkateswara College of Engineering</h3><p>B.Tech. Artificial Intelligence and Data Science</p><p class="soft">Dec 2020 to May 2024<br>GPA: 3.22/4.00</p></div>
   </div>
+  <p class="also"><b>Also:</b> 2025 SAS Hackathon participant, December 2025.</p>
 </div></section>
 </main>
 
@@ -161,6 +178,9 @@ nav a{text-decoration:none;font-size:15px;font-weight:600;padding-block:11px}nav
   <a class="mail" href="mailto:rathnamshivakumar78@gmail.com">rathnamshivakumar78@gmail.com</a>
 </div></section>
 
+<dialog id="ev" aria-labelledby="evt"><header><h2 id="evt"></h2><p id="evs"></p></header>
+<dl><div><dt>Where it comes from</dt><dd id="ev1"></dd></div><div><dt>How it was measured</dt><dd id="ev2"></dd></div><div><dt>What it doesn't show</dt><dd id="ev3"></dd></div></dl>
+<footer><button type="button" class="b go" id="evx">Close</button><a class="b" id="evl" hidden>See the code</a></footer></dialog>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -214,6 +234,21 @@ const eye=new IntersectionObserver(e=>{seen=e[0].isIntersecting;kick()});eye.obs
 $('play').hidden=false;
 $('play').onclick=()=>{run=!run;$('play').textContent=run?'Pause':'Play';kick()};
 
+}
+{
+const $=i=>document.getElementById(i);
+/* Check my numbers: [number, claim, source, method, limit, link] */
+const REPO='https://github.com/lsganeshrathnam/student-performance-prediction',EV={
+years:['2+ years','building ML and AI systems','My resume, adding up three roles: Photon, Accenture and Augment AI Labs.','Aug 2022 to Feb 2023, Mar 2023 to Jul 2024, and Jun to Sep 2026. That is about 27 months.','Two of the three roles were internships.'],
+recall:['0.69 to 0.78','equipment failure recall at Accenture','My resume. The client data is private, so I can\'t link to it.','Recall is the share of real failures the model caught. I trained gradient boosting models on past fault labels, using earlier data for training and later data for testing.','Recall alone doesn\'t count false alerts. We tracked those separately against technician maintenance records.'],
+checks:['13% fewer','unnecessary equipment checks','My resume. The client data is private, so I can\'t link to it.','I compared model alerts with eight weeks of technician inspection logs, then adjusted the risk thresholds.','This was a client pilot, not a full rollout.'],
+prec:['9% better','offline Precision@10 at Photon','My resume. The company data is private, so I can\'t link to it.','I compared the recommender with simply showing the most popular products, on interactions held back from training.','This was an offline test, so it doesn\'t show how live shoppers would respond.'],
+tat:['58.2% to 74.1%','accuracy on logical questions','Our group course report, Figure 3.','We used Gemini 2.5 Flash on TAT-QA questions and compared prompts with no example against prompts with one worked example.','It covers logical questions only, not the whole system. We didn\'t compare it with other published systems.'],
+outs:['100+ outputs','reviewed by hand','My resume.','I read generated questions and checked them for clear wording, repetition and fit with the course content.','This counts how much I reviewed. It isn\'t a quality score.'],
+rf:['86.6%','Random Forest accuracy','The results table in my public GitHub repo.','70/30 train-test split with a fixed random seed. The model was tuned with 5-fold cross-validation.','Some students appear in both course files, so the same person can be in training and test data. Our original 2023 run scored 89% on a different split.',REPO],
+nog:['64.7%','accuracy without earlier grades','The results table in my public GitHub repo.','Same model and split, with the first- and second-period grades removed.','This is the fairer number for spotting struggling students early, before any grades exist.',REPO]};
+const ev=$('ev');document.querySelectorAll('.n').forEach(b=>b.onclick=()=>{const e=EV[b.dataset.n];$('evt').textContent=e[0];$('evs').textContent=e[1];for(let i=1;i<4;i++)$('ev'+i).textContent=e[i+1];$('evl').hidden=!e[5];if(e[5])$('evl').href=e[5];ev.showModal();ev.scrollTop=0});
+$('evx').onclick=()=>ev.close();ev.onclick=e=>{if(e.target===ev)ev.close()};
 }
 </script>
 </body>
